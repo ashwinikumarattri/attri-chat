@@ -1,0 +1,34 @@
+# Secrets & Environment Variables
+.env
+.env.*
+*.local
+
+# IDE & OS
+.idea/
+*.iml
+.DS_Store
+
+# Backend (Gradle / Kotlin / Java)
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Frontend (Expo / Node / TypeScript)
+node_modules/
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+.kotlin/
+.metro-health-check*
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+*.tsbuildinfo
+*.pem
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
